@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-select=none">
+    <title>Тетрис Оюну</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Тетрис</h1>
+        <div class="score-board">Упай: <span id="score">0</span></div>
+        
+        <div class="canvas-wrapper">
+            <canvas id="tetris" width="240" height="400"></canvas>
+        </div>
+
+        <div class="mobile-controls">
+            <button class="btn btn-left" id="leftBtn">←</button>
+            <button class="btn btn-rotate" id="rotateBtn">↻</button>
+            <button class="btn btn-right" id="rightBtn">→</button>
+            <button class="btn btn-drop" id="dropBtn">↓</button>
+        </div>
+
+        <div class="desktop-controls">
+            <p>🕹️ **Башкаруу:** Жебелер (← ↑ Arrow) менен ойноңуз.</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
